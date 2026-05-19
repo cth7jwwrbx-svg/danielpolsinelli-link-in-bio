@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniele Polsinelli — AI Marketing</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  background: #0a0a0f;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+.container {
+  max-width: 480px;
+  width: 100%;
+}
+.profile {
+  text-align: center;
+  margin-bottom: 32px;
+}
+.profile-pic {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00c3ff, #ff6b35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  margin: 0 auto 16px;
+}
+h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.bio {
+  color: #aaa;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.bio .highlight {
+  color: #00c3ff;
+  font-weight: 600;
+}
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+.link-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 24px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  transition: transform 0.15s, opacity 0.15s;
+  position: relative;
+  overflow: hidden;
+}
+.link-btn:hover {
+  transform: scale(1.02);
+  opacity: 0.9;
+}
+.link-btn:active {
+  transform: scale(0.98);
+}
+.btn-primary {
+  background: linear-gradient(135deg, #00c3ff, #0099cc);
+  box-shadow: 0 4px 20px rgba(0, 195, 255, 0.3);
+}
+.btn-secondary {
+  background: linear-gradient(135deg, #ff6b35, #cc5522);
+  box-shadow: 0 4px 20px rgba(255, 107, 53, 0.3);
+}
+.btn-dark {
+  background: #1a1a24;
+  border: 1px solid #333;
+}
+.btn-ig {
+  background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+}
+.btn-fb {
+  background: #1877f2;
+}
+.icon {
+  font-size: 20px;
+}
+.earnings {
+  background: #1a1a24;
+  border: 1px solid #333;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+.earnings h2 {
+  font-size: 14px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+.earnings .amount {
+  font-size: 42px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #00c3ff, #ff6b35);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.earnings .label {
+  font-size: 13px;
+  color: #666;
+  margin-top: 4px;
+}
+.testimonial {
+  background: #1a1a24;
+  border: 1px solid #333;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+.testimonial p {
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.6;
+  font-style: italic;
+}
+.testimonial .author {
+  font-size: 13px;
+  color: #888;
+  margin-top: 10px;
+  font-style: normal;
+}
+.footer {
+  text-align: center;
+  color: #444;
+  font-size: 12px;
+  margin-top: 20px;
+}
+.pulse {
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="profile">
+    <div class="profile-pic">🤖</div>
+    <h1>Daniele Polsinelli</h1>
+    <p class="bio">I help entrepreneurs & businesses <span class="highlight">10x their growth</span> using AI marketing tools. No fluff. Just results.</p>
+  </div>
+
+  <div class="earnings">
+    <h2>This Month's Results</h2>
+    <div class="amount pulse">$0</div>
+    <div class="label">— tracking starts now —</div>
+  </div>
+
+  <div class="testimonial">
+    <p>"I went from posting on social media with zero results to generating consistent leads using AI. This course changed everything."</p>
+    <div class="author">— AI Freedom Student</div>
+  </div>
+
+  <div class="links">
+    <!-- PRIMARY CTA: AI Freedom affiliate link — REPLACE THIS -->
+    <a href="https://YOUR_AFFILIATE_LINK_HERE" class="link-btn btn-primary" target="_blank" rel="noopener">
+      <span class="icon">🚀</span>
+      Join AI Freedom Course →
+    </a>
+
+    <a href="https://YOUR_AFFILIATE_LINK_HERE" class="link-btn btn-secondary" target="_blank" rel="noopener">
+      <span class="icon">🎓</span>
+      Free AI Marketing Masterclass
+    </a>
+
+    <a href="https://instagram.com/danielpolsi" class="link-btn btn-ig" target="_blank" rel="noopener">
+      <span class="icon">📸</span>
+      Follow on Instagram
+    </a>
+
+    <a href="https://facebook.com/DanielePolsinelli" class="link-btn btn-fb" target="_blank" rel="noopener">
+      <span class="icon">👥</span>
+      Facebook Page
+    </a>
+
+    <a href="mailto:reply@danielpolsinelli.ca" class="link-btn btn-dark">
+      <span class="icon">✉️</span>
+      Work With Me
+    </a>
+  </div>
+
+  <div class="footer">
+    © 2026 Daniele Polsinelli · All rights reserved
+  </div>
+
+</div>
+
+<!-- Simple click tracking — logs to console, replace with your analytics -->
+<script>
+document.querySelectorAll('.link-btn').forEach(btn => {
+  btn.addEventListener('click', function() {
+    const text = this.textContent.trim();
+    const href = this.href || 'mailto';
+    console.log('[CLICK]', text, href);
+    // TODO: send to your analytics/tracking
+  });
+});
+</script>
+</body>
+</html>
